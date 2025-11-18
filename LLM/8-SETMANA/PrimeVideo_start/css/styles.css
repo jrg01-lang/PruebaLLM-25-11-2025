@@ -22,60 +22,88 @@ body {
   text-decoration: none;
   color: var(--mainTextColor);
 }
-
-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 20px;
-  background-color: var(--mainColor);
-}
-header img {
-  height: auto;
-  width: auto;
-} 
-
-.item-submenu {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  position: relative;
-}
-.menu {
-  display: flex;
-  z-index: 10;
-  flex-direction: column;
-  gap: 10px;
-
-  position: absolute;
-
-  top: -400px;
-  padding: 10px;
-  width: 0px;
-  height: 0px;
-  opacity: 1  ;
-  background-color: #213144;
-  color: var(--mainTextColor);
-  text-decoration: none;
-  
-}
-.menu a {
-  text-decoration: none;
-  color: var(--mainTextColor);
-  padding-bottom: 10px;
-  border-bottom: 1px gray solid;
-}
-
-.item-submenu:hover .menu {
-  transition: opacity 0.3s ease, transform 0.3s ease;
-  transition: height 0.3s ease, transform 0.3s ease;
-  display: flex;
-  opacity: 1;
-  height: 210px;
-  width: 250px;
-  top: 40px;
-}
-
-/* CSS main */
+/* CSS Header */
 /*--------------------------*/
+header nav{
+  display: flex;
+  justify-content: space-between;
+
+  a {
+    display: inline-block;
+    font-size: 17px;
+    color: white;
+    font-weight: 400;
+    padding: 0 10px;
+    text-decoration: none;
+    min-width: 120px;
+    text-align: center;
+    border-bottom: solid 2 px transparent;
+  }
+  a:hover {
+    border-bottom: solid 2px yellow
+  }
+
+  .item-submenu {
+    position: relative;
+  }
+
+  .submenu{
+    display: none;
+    position: absolute;
+    border: 1px #000;
+    background-color: rgb(42, 42, 58);
+    box-shadow: 0px 6px 15px -2px #000000;
+    border-radius: 3px;  
+  }
+
+  .submenu a:last-child {
+    border-bottom: none;
+  }
+  .item-submenu:hover .submenu {
+    display: block;
+  }
+
+  header .container-right {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+
+    .user {
+      display: inline-block;
+      border-radius: 15px;
+      background-color: #1d81a9;
+      padding: 5px 15px;
+      margin: 0 20px;
+   }
+   .container-search{
+    border: solid 1px #ccc;
+    background-color: #1a232e;
+
+    #input-search{
+      height: 30px;
+      width: 300px;
+      background-color: #1a232e;
+      border: 0;
+      color: white;
+      font-size: 16px;
+      padding: 5px;
+    }
+
+    .fa-search {
+      background-color: #1d2b38;
+      color: white;
+      font-size: 25px;
+      font-weight: bolder;
+      border: 0;
+      padding: 4px;
+
+    }
+    
+   }
+
+
+
+
+  }
+
+}
