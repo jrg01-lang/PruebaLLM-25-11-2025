@@ -1,0 +1,81 @@
+/* Imports */
+
+
+/* CSS general */
+/*--------------------------*/
+:root {
+  --mainColor: #1a242f;
+  --mainBgColor: #0f171e;
+  --bgColor: #1a242f;
+  --mainTextColor: white;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 1px solid red;
+}
+body {
+  font-size: 16px;
+  font-family: Arial;
+  background-color: #0f171e;
+  text-decoration: none;
+  color: var(--mainTextColor);
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--mainColor);
+}
+header img {
+  height: auto;
+  width: auto;
+} 
+
+.item-submenu {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+}
+.menu {
+  display: flex;
+  z-index: 10;
+  flex-direction: column;
+  gap: 10px;
+
+  position: absolute;
+
+  top: -400px;
+  padding: 10px;
+  width: 0px;
+  height: 0px;
+  opacity: 1  ;
+  background-color: #213144;
+  color: var(--mainTextColor);
+  text-decoration: none;
+  
+}
+.menu a {
+  text-decoration: none;
+  color: var(--mainTextColor);
+  padding-bottom: 10px;
+  border-bottom: 1px gray solid;
+}
+
+.item-submenu:hover .menu {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  transition: height 0.3s ease, transform 0.3s ease;
+  display: flex;
+  opacity: 1;
+  height: 210px;
+  width: 250px;
+  top: 40px;
+}
+
+/* CSS main */
+/*--------------------------*/

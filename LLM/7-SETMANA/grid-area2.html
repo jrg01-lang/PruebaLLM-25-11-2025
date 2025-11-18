@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         /* MOVIL */
+            
+        .grid-container{
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+            height: 95vh;
+            gap: 10px;
+            grid-template-areas: 
+            "Header"
+            "aside"
+            "bloque1"
+            "bloque2"
+            "bloque3"
+            "bloque4"
+            "registro";
+            .header{
+                grid-area: Header;
+            }
+            .aside{
+                grid-area: aside;
+            }
+            .section1{
+                grid-area: bloque1;
+            }
+            .section2{
+                grid-area: bloque2;
+            }
+            .section3{
+                grid-area: bloque3;
+            }
+            .section4{
+                grid-area: bloque4;
+            }
+            
+            .Registronewsletter{
+                grid-area: registro;
+            }
+            section, article, .aside{
+                background-color: beige;
+                border:1px solid black;     
+                display: flex;
+                justify-content: center;
+                align-items: center;  
+            }
+        }
+        
+         /* TABLET */
+        @media (min-width: 768px) {
+            .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+            height: 95vh;
+            gap: 10px;
+            grid-template-areas: 
+            "Header Header Header"
+            "aside bloque1 bloque1"
+            "aside bloque2 bloque2"
+            "aside bloque3 bloque3"
+            "aside bloque4 bloque4"
+            "registro registro registro";
+            .header{
+                grid-area: Header;
+            }
+            .aside{
+                grid-area: aside;
+            }
+            .section1{
+                grid-area: bloque1;
+            }
+            .section2{
+                grid-area: bloque2;
+            }
+            .section3{
+                grid-area: bloque3;
+            }
+            .section4{
+                grid-area: bloque4;
+            }
+            
+            .Registronewsletter{
+                grid-area: registro;
+            }
+            section, article, .aside{
+                background-color: beige;
+                border:1px solid black;     
+                display: flex;
+                justify-content: center;
+                align-items: center;  
+            }
+        }
+        }
+         /* DESkTOP */
+        @media (min-width: 992px) {
+            .grid-container{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr;
+            height: 95vh;
+            gap: 10px;
+            grid-template-areas: 
+            "Header Header Header"
+            "aside bloque1 bloque2"
+            "aside bloque3 bloque4"
+            "registro registro registro";
+            .header{
+                grid-area: Header;
+            }
+            .aside{
+                grid-area: aside;
+            }
+            .section1{
+                grid-area: bloque1;
+            }
+            .section2{
+                grid-area: bloque2;
+            }
+            .section3{
+                grid-area: bloque3;
+            }
+            .section4{
+                grid-area: bloque4;
+            }
+            
+            .Registronewsletter{
+                grid-area: registro;
+            }
+            section, article, .aside{
+                background-color: beige;
+                border:1px solid black;     
+                display: flex;
+                justify-content: center;
+                align-items: center;  
+            }
+        }
+        }
+       
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        <section class="header">
+            Header
+        </section>
+        <aside class="aside">
+            aside
+        </aside>
+        <article class="section1">
+            NEWS
+        </article>
+        <article class="section2">
+            NEWS
+        </article>
+        <article class="section3">
+            NEWS
+        </article>
+        <article class="section4">
+            NEWS
+        </article>
+        <section class="Registronewsletter">
+            Registro newsletter
+        </section>
+    </div>
+</body>
+</html>
