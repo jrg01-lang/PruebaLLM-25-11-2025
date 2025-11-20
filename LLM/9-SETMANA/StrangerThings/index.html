@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background-color: black;
+      }
+      .card {
+        position: relative;
+        width: 340px;
+        color: rgb(255, 255, 255);
+
+        .temporada {
+          position: absolute;
+          top: 10px;
+          right: 5px;
+          font: bold 1rem Arial;
+          background-color: rgba(0, 0, 0, 0.5);
+          padding: 4px;
+        }
+      }
+      .info {
+        padding: 0.8rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .pegi {
+          background-color: red;
+          padding: 4px;
+          border-radius: 4px;
+          font: normal 0.8 Arial;
+          font-weight: bolder;
+          margin-right: 0.5rem;
+        }
+      }
+      .year {
+        font: normal 1rem Arial;
+        font-weight: bolder;
+      }
+      .more {
+        font: normal 1.2rem Geneva;
+        font-weight: bolder;
+        width: 1.5rem;
+        height: 1.5rem;
+        border: 1px solid white;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .stars-container {
+        display: flex;
+        justify-content: start;
+        gap: 3px;
+        padding-left: 0.8rem;
+
+        .star,
+        .star-off {
+          width: 20px;
+          height: 20px;
+          background-color: gold;
+          clip-path: polygon(
+            50% 0%,
+            61% 35%,
+            98% 35%,
+            68% 57%,
+            79% 91%,
+            50% 70%,
+            21% 91%,
+            32% 57%,
+            2% 35%,
+            39% 35%
+          );
+        }
+        .star-off {
+          background-color: gray;
+        }
+      }
+
+      .description {
+        font: normal 1.1rem Arial;
+        text-align: justify;
+        padding: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <article class="card">
+      <div class="temporada">2 Temporadas</div>
+      <img src="/LLM/9-SETMANA/img/similar-the-witcher.jpg" alt="Witcher" />
+      <div class="info">
+        <div>
+          <span class="pegi">16+</span>
+          <span class="year">2021</span>
+        </div>
+        <div class="more">+</div>
+      </div>
+      <div class="stars-container">
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star"></div>
+        <div class="star-off"></div>
+        <div class="star-off"></div>
+      </div>
+      <p class="description">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil totam
+        architecto, ducimus esse veritatis dignissimos quae incidunt accusantium
+        reprehenderit dolorem error impedit maxime quia blanditiis quam optio,
+        sint, eaque accusamus!
+      </p>
+    </article>
+  </body>
+</html>
