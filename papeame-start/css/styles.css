@@ -1,0 +1,218 @@
+/* Imports */
+
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&family=Oswald:wght@200..700&display=swap");
+:root {
+  --mainColor: rgb(255, 115, 0);
+  --textwhite: white;
+  --mainTextColor: rgb(52, 50, 50);
+  --mainGray: rgba(233, 227, 227, 0.701);
+}
+
+/* CSS general */
+/*--------------------------*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-size: 16px;
+  font-family: Arial;
+  background-color: #ffffff;
+  text-decoration: none;
+  color: var(--mainTextColor);
+}
+
+/* Header */
+/*--------------------------*/
+header {
+  background-color: rgb(222, 221, 221);
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position:fixed;
+  width: 100%;
+  height: 70px;
+
+  #MainTitle {
+    font-family: "Oswald", sans-serif;
+    color: var(--mainColor);
+  }
+
+  #input-search {
+    width: 400px;
+    height: 50px;
+    border-start-end-radius: calc(20px);
+    border-end-start-radius: calc(20px);
+    border-top-left-radius: calc(20px);
+    border-bottom-right-radius: calc(20px);
+    border: gray solid 2px;
+    margin: 10px;
+  }
+
+  .container-search {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .item-submenu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 50px;
+    i {
+      color: var(--mainColor);
+    }
+    a {
+      margin: 10px;
+      color: var(--mainTextColor);
+    }
+  }
+}
+
+/* Banner/Hero */
+/*--------------------------*/
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--mainColor);
+  height: 250px;
+  h1,
+  p {
+    color: var(--textwhite);
+    text-align: center;
+  }
+}
+
+/* Main */
+/*--------------------------*/
+
+main {
+  margin: 0 20%;
+  background-color: var(--mainGray);
+  span {
+    color: var(--mainColor);
+  }
+  .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    height: 80vh;
+    gap: 10px;
+    grid-template-areas:
+      "Aside Burger Burger Pizzeria Pizzeria"
+      "Aside Sushi Sushi Chino-Chaoli Chino-Chaoli";
+    .aside {
+      grid-area: Aside;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: white;
+      a{
+        color: black;
+        font-weight: 600;
+        font-size: 15px;
+      }
+      legend{
+        color: rgb(71, 71, 71);
+        font-weight: 600;
+        font-size: 20px;
+      }
+    }
+    .Burger {
+      grid-area: Burger;
+    }
+    .Pizzeria {
+      grid-area: Pizzeria;
+    }
+    .Sushi {
+      grid-area: Sushi;
+    }
+    .Chino-Chaoli {
+      grid-area: Chino-Chaoli;
+    }
+
+    article {
+      img {
+        width: 100%;
+        height: 50%;
+      }
+      background-color: white;
+      h1 {
+        font-size: 100%;
+      }
+      p {
+        font-size: 80%;
+      }
+      .Info-article {
+        display: flex;
+        justify-content: space-between;
+        align-items:end;
+        height: 60px;
+        .Rating {
+          color: var(--mainColor);
+        }
+
+        .Time {
+            color: black;
+        }
+
+        .Price{
+            color: blue;
+            border: solid 1px black;
+        }
+      }
+    }
+  }
+}
+/*FOOTER*/
+
+footer {
+  margin-top: 20px;
+  padding: 10px 10px;
+  background-color: #1a232e;
+
+  .Container-Footer{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+  }
+
+  a {
+    color: var(--mainColor);
+    text-decoration: none;
+    display: inline-block;
+    padding: 5px 10px;
+
+    &:hover {
+      color: rgb(255, 255, 255);
+    }
+  }
+  p {
+    color: white;
+  }
+  #input-search-email {
+    width: 400px;
+    height: 40px;
+    border: gray solid 2px;
+   
+  }
+  button {
+    width: 100px;
+    height: 40px;
+    background-color: var(--mainColor);
+    color: white;
+    font-weight: 600;
+    border: transparent;
+  }
+  .Derechos {
+    color: gray;
+    text-align: center;
+  }
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAPEAME</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <!--HEADER-->
+    <header>
+      <h1 id="MainTitle">PapeaME</h1>
+      <div class="container-search">
+        <i
+          class="fas fa-search"
+          style="color: rgb(84, 84, 84); font-size: 30px"
+        ></i>
+        <input
+          type="text"
+          id="input-search"
+          placeholder="Busca por restaurante o comida: Ej. Pizza, Hamburgesa"
+        />
+      </div>
+
+      <nav>
+        <div class="item-submenu">
+          <a class="nav-a"
+            ><i class="fa-solid fa-globe"></i> Idioma
+            <i class="far fa-caret-square-down" style="color: black"></i
+          ></a>
+          <a href=""><i class="fa-regular fa-circle-question"></i> Ayuda</a>
+          <a href=""><i class="fa-solid fa-user"></i> Iniciar Sesión</a>
+          <a href=""><i class="fa-solid fa-basket-shopping"></i> Cesta (0)</a>
+        </div>
+      </nav>
+    </header>
+
+    <!--BANNER-->
+
+    <div class="banner">
+      <div class="banner-text">
+        <h1>Pida Comida a Domicilio!</h1>
+        <br />
+        <p>
+          Encontra los mejores restuarantes cerca de ti. Tenemos 12 locales
+          abiertos ahora mismo!
+        </p>
+      </div>
+    </div>
+
+    <!--MAIN-->
+
+    <main>
+      <span>Home>Búsqueda>07141 Marratxi</span>
+      <div class="grid-container">
+        <aside class="aside">
+          <fieldset>
+            <legend>Filtrar resultados</legend>
+
+            <br />
+            <a>Ordenar por:</a>
+            <br />
+            <select name="Filtro">
+              <option value="alf">Mejor Coincidencia</option>
+            </select>
+            <br />
+            <br />
+            <a>Cocina:</a>
+            <br />
+            <br />
+            <div>
+              <input type="checkbox" name="Burger" id="" />Hamburgesas (5)
+              <br />
+              <input type="checkbox" name="Pizza" id="" />Pizza (3) <br />
+              <input type="checkbox" name="Asiatica" id="" />Asiatica (2)<br />
+              <input type="checkbox" name="Española" id="" />Española (1)<br />
+            </div>
+            <br />
+            <a>Características:</a>
+            <br />
+            <br />
+            <div>
+              <input type="checkbox" name="gratis" id="" />Sin gastos de
+              envió<br />
+              <input type="checkbox" name="Offertas" id="" />Ofertas<br />
+            </div>
+            <br />
+            <div>
+              <label>Usuarios premium:</label>
+              <br />
+              <br />
+              <input type="radio" name="premium" value="F" />Si
+              <input type="radio" name="premium" value="P" />No
+            </div>
+            <br />
+          </fieldset>
+        </aside>
+        <article class="Burger">
+          <img src="./img/hamburguesa.webp" alt="" />
+          <h1>Burger Shack Marratxi</h1>
+          <br />
+          <p>Hamburguesas, Americana, Patatas fritas</p>
+          <br />
+          <div class="Info-article">
+            <a class="Rating"
+              ><i class="fa-solid fa-star" style="color: yellow"></i> 4.5/5</a
+            >
+            <a class="Time">
+              <i class="fa-solid fa-bicycle" style="color: red"></i>
+              30-40 min
+            </a>
+            <a class="Price"> Min. 10€ </a>
+          </div>
+        </article>
+        <article class="Pizzeria">
+          <img src="./img/pizzas.webp" alt="" />
+          <h1>Pizzeria II Forno</h1>
+          <br />
+          <p>Pizza, Italiana, Pastas</p>
+          <br />
+          <div class="Info-article">
+            <a class="Rating"
+              ><i class="fa-solid fa-star" style="color: yellow"></i> 4.8/5</a
+            >
+            <a class="Time">
+              <i class="fa-solid fa-bicycle" style="color: red"></i>
+              20-30 min
+            </a>
+            <a class="Price"> Min. 12€ </a>
+          </div>
+        </article>
+        <article class="Sushi">
+          <img src="./img/sushi.webp" alt="" />
+          <h1>Sushi Go!</h1>
+          <br />
+          <p>Japonesa, Susho, Noodles</p>
+          <br />
+          <div class="Info-article">
+            <a class="Rating"
+              ><i class="fa-solid fa-star" style="color: yellow"></i> 4.2/5</a
+            >
+            <a class="Time">
+              <i class="fa-solid fa-bicycle" style="color: red"></i>
+              45-55 min
+            </a>
+            <a class="Price"> Min. 15€ </a>
+          </div>
+        </article>
+        <article class="Chino-Chaoli">
+          <img src="./img/chino.webp" alt="" />
+          <h1>Chino Chaoli The king</h1>
+          <br />
+          <p>China, Arroz, Fideos</p>
+          <br />
+          <div class="Info-article">
+            <a class="Rating"
+              ><i class="fa-solid fa-star" style="color: yellow"></i> 4.6/5</a
+            >
+            <a class="Time">
+              <i class="fa-solid fa-bicycle" style="color: red"></i>
+              35-45 min
+            </a>
+            <a class="Price"> Min. 8€ </a>
+          </div>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <div class="Container-Footer">
+        <div>
+          <a>Suscribete a nuestra Newsletter!</a>
+          <br />
+          <p>
+            Recibe las mejores ofertas y noticas de Marratxi directamente en tu
+            email
+          </p>
+          <input
+            type="text"
+            id="input-search-email"
+            placeholder="Introduce tu email"
+          />
+          <button>Suscribir</button>
+        </div>
+        <div>
+          <a>Servicio al Cliente</a>
+          <p>Contacto</p>
+          <p>Preguntas Frecuentes</p>
+          <p>Términos y Condiciones</p>
+        </div>
+      </div>
+
+      <div>
+        <p class="Derechos">@2025 PapeaML Proyecto Web. todos los derechos reservados</p>
+      </div>
+    </footer>
+  </body>
+</html>
